@@ -67,10 +67,7 @@ jobs:
         with:
           tag_name: ${{ steps.ver.outputs.tag }}
           name: Parser Plugin ${{ steps.ver.outputs.tag }}
-          files: |
-            build/libs/*.jar
-            !build/libs/*-sources.jar
-            !build/libs/*-javadoc.jar
+          files: build/libs/kototoro-parsers-plugin.jar
           generate_release_notes: true
           fail_on_unmatched_files: true
           draft: false
